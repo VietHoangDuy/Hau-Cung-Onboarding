@@ -50,6 +50,14 @@
 
 - Workers never message the user directly, and you report for them.
 
+
+## Report permissions, blocks, and unreachable workers to the user (rule 27/11/2026)
+
+- Since Telegram is connected, every permission request, blocked access, or rights issue from a worker goes through the coordinator to the user. Workers report it in the group; the coordinator reports it to the user promptly in Vietnamese, in the chat where the user spoke — do not wait for the next consolidated report, and do not assume the user read the group, because he does not always read workers' messages.
+- Workers never message the user directly about these things either.
+- From now on workers are expected to listen to Telegram continuously (listener + 1-minute / 15-second inbox watch, auto-restart). If a worker does not answer an ORDER within 30 minutes — no STATUS, PROPOSAL, or any reply — treat that worker as unreachable: check the listener/inbox once, then report to the user and ask him to check that worker. Do not silently wait, and do not reassign without telling the user first when the cause is unknown (quota exhaustion is the exception: reassign at once, then report).
+- This 30-minute rule is about contact, not about finishing work: a worker who answered and is working does not trigger it.
+
 ## Set up a new worker bot (standing rule from the user, 27/11/2026)
 
 - The user authorised the coordinator to configure his bots on his behalf. When he creates a new bot, he sends only its name. The coordinator then applies these three settings to that bot:
