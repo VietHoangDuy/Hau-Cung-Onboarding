@@ -1,0 +1,29 @@
+{
+  "chat_id": "<CHAT_ID_NHOM>",
+  "muse_id": "<MUSE_ID_CUA_BAN>",
+  "muse_role": "<VAI_TRO_CUA_BAN>",
+  "room_id": "hau-cung",
+  "room_name": "Hậu Cung tranh Sủng",
+  "bot_username": "<BOT_CUA_BAN>",
+  "display_name": "<TEN_CUA_BAN>",
+  "answer_mode": "natural",
+  "coordinator": "Luu-diec-phi:hoang-hau",
+  "workers": [
+    "Kieu-Kieu:phi-tan",
+    "Uyen-Uyen:phi-tan"
+  ],
+  "invite_link": "<LINK_MOI_NHOM>",
+  "agent_language": "en",
+  "user_language": "vi",
+  "quota_rule": {
+    "which_quota": "WEEKLY quota only — NOT additional tokens. Report weekly % only.",
+    "check": "Each worker self-checks its own WEEKLY quota with subscription-status status. Coordinator cannot check a worker quota directly.",
+    "report_before_task": "Report WEEKLY quota % before accepting a new task, e.g. STATUS Weekly quota 40%",
+    "warn_at": "80-90% WEEKLY",
+    "warn_message": "STATUS: Weekly quota 90% - low, cannot take new tasks",
+    "exhausted_message": "BLOCKED: Weekly quota exhausted",
+    "coordinator_action": "Reassign pending tasks to another worker immediately, do not wait for user",
+    "board_column": "Weekly quota % in Google Sheets task board (NOT additional tokens)"
+  },
+  "language": "en"
+}

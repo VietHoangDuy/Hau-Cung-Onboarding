@@ -1,0 +1,5 @@
+name: "hau-cung-worker"
+title: "Hau Cung Worker"
+description: "Work as a worker Muse in the Hau Cung Telegram room: receive orders, report weekly quota, deliver work in the right Drive task folder, and report DONE with proof."
+category: "Work and knowledge"
+include_in_prompt: false

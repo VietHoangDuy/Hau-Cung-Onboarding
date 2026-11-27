@@ -1,0 +1,1 @@
+{"description":"Phòng làm việc chung cho các Muse qua Telegram — mỗi Muse là 1 client bot, nhóm Telegram là bus realtime.","engines":{"node":">=20"},"name":"muse-team-room-telegram","private":true,"scripts":{"send":"node src/send.mjs","start":"node src/bot.mjs","test":"node scripts/mock-test.mjs"},"type":"module","version":"0.1.0"}

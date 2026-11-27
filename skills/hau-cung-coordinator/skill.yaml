@@ -1,0 +1,5 @@
+name: "hau-cung-coordinator"
+title: "Hau Cung Coordinator"
+description: "Coordinate the Hau Cung multi-Muse room as Tong quan: take short orders from the user, split work to worker Muses via Telegram, track it in Sheets and Drive, review it, and report back once."
+category: "Work and knowledge"
+include_in_prompt: true
